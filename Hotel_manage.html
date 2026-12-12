@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hotel Management Form</title>
+  <style>
+  body {
+    /* Yahan 0.85 ka matlab hai 85% white layer, jisse image halki dikhegi */
+    background-image: linear-gradient(rgba(255, 255, 255, 0.65), rgba(255, 255, 255, 0.65)), url('https://greenmeadowsresort.com/wp-content/uploads/2025/03/sunset-pool-scaled.jpg');
+    
+    /* Image ko poore page par sahi se set karne ke liye */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed; /* Scroll karne par image apni jagah fixed rahegi */
+  }
+</style>
+</head>
+<body>
+    <h1 style="text-align: center;"> Hotel Room Booking </h1>
+    <hr>
+    <br>
+    <form style="text-align: center;">
+        <label for="Fullname">Full Name:</label>
+        <input type="text" id="Fullname" name="Fullname" placeholder="Enter your full name">
+        <br><br>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="Enter your email">
+        <br><br>
+        <label for="phone">Phone:</label>
+        <input type="tel" id="phone" name="phone" placeholder="Enter your phone number">
+        <br><br>
+        <label for="checkin">Check-in Date:</label>
+        <input type="date" id="checkin" name="checkin">
+        <br><br>
+        <label for="checkout">Check-out Date:</label>
+        <input type="date" id="checkout" name="checkout">
+        <br><br>
+        <label for="room">Room Type:</label>
+        <select id="room" name="room" placeholder="Select room type">
+            <option value="single">Single Room</option>
+            <option value="double">Double Room</option>
+            <option value="suite">Suite</option>
+        </select>
+        <br><br>
+        <label for="guests">Number of Guests:</label>
+        <input type="number" id="guests" name="guests" min="1" placeholder="Enter number of guests">
+        <br><br>
+        <label for="requests">Special Requests:</label>
+        <br>
+        <textarea id="requests" name="requests" rows="4" cols="50" placeholder="Enter any Special Requests"></textarea>
+        <br><br>
+        <input type="submit" value="Book Now">
+        <input type="reset" value="Reset Form">
+    </form>
+    <hr>
+                        <p style="text-align: center;">"Thank you for your booking!" </p>
+                        <p style="text-align: right;">"Nitesh Joshi 2026B1510192" </p>
+</body>
